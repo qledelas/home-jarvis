@@ -2,3 +2,4 @@
 beszel_agent_data/*
 beszel_data/*
 homeassistant/automations.yaml
+homeassistant/.HA_VERSION

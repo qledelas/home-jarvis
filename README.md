@@ -248,6 +248,21 @@ docker build https://github.com/bokub/ha-linky.git -f standalone.Dockerfile -t h
 docker compose --profile linky up -d
 ```
 
+### Mise à jour
+
+Pour mettre à jour automatiquement les images Docker et redémarrer les services du profil `all` chaque jour à 7 h, ouvrir la crontab :
+
+```bash
+crontab -e
+```
+
+Ajouter la ligne suivante, en adaptant le chemin si le dépôt se trouve ailleurs :
+
+```cron
+0 7 * * * cd /home/lecube/home-jarvis && docker compose --profile all pull && docker compose --profile all up -d
+```
+
+Le `up -d` ne sera exécuté que si le téléchargement des images (`pull`) réussit.
 
 # Next step
 

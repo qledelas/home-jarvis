@@ -19,6 +19,3 @@ google_assistant:
   project_id: maison-10611
   service_account: !include service_account.json
   report_state: true
-  exposed_domains:
-    - light
-    - script

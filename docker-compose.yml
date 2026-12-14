@@ -86,7 +86,6 @@ services:
   ha-linky:
     profiles:
       - linky
-      - all
     container_name: ha-linky
     restart: unless-stopped  
     image: ha-linky
